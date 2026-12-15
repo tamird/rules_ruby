@@ -20,6 +20,7 @@ use_repo(ruby, "ruby")
 
 ruby.bundle_fetch(
     name = "bundle",
+    build_tools = ["@ruby//:ruby"],
     srcs = [
         "//:gem.gemspec",
         "//:lib/gem/version.rb",
